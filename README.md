@@ -1,21 +1,49 @@
-# Network science and Graph Learning for Facebook 100 datasets
+# Network Science and Graph Learning on Facebook100 Networks
 
-Project Overview
+This repository contains a complete experimental study of large-scale university social networks from the Facebook100 (FB100) dataset, using tools from network science and graph learning.
 
-This repository contains the complete code and experiments for the Network Science and Graph Learning assignment based on the Facebook100 (FB100) dataset.
+The goal of the project is to understand how social structure emerges in online friendship networks and how node attributes such as graduation year, dormitory, gender, and academic major relate to network topology.
 
-The project investigates how social structure emerges in university Facebook networks using tools from network science, graph learning, and statistical analysis.
+## Project Scope
 
-Degree and structural analysis
+The project explores Facebook university networks through multiple complementary analyses:
 
-Computed and visualized degree distributions for multiple FB100 networks.
+Structural analysis of large social graphs
 
-Compared structural properties across universities.
+Statistical characterization of node-level and network-level properties
 
-Assortativity analysis (100 networks)
+Attribute-based analysis of social mixing patterns
 
-Computed assortativity coefficients for: gender, dorm, academic major, student/faculty status, node degree
+Prediction tasks using graph structure alone
 
-Analyzed assortativity vs. network size and distributions across all FB100 networks.
+Community detection and interpretation of group formation mechanisms
 
-Interpreted results in terms of homophily and social mechanisms.
+All experiments are conducted on real-world networks containing thousands of nodes and hundreds of thousands of edges.
+
+## Main Analyses Performed
+### Social Mixing and Structural Patterns
+
+We analyze how friendships are organized with respect to different student attributes.
+This includes studying whether nodes with similar attributes are more likely to connect, and how these tendencies vary across universities and network sizes.
+
+### Link Prediction
+
+We investigate whether missing friendships can be predicted using only the network structure.
+Several classic neighborhood-based link prediction methods are implemented from scratch and evaluated using precision and recall on multiple networks.
+
+### Recovering Missing Node Attributes
+
+We address a semi-supervised learning problem where a fraction of node labels is hidden.
+A label propagation algorithm is used to infer missing attributes by exploiting the graph structure, and performance is evaluated across multiple attributes and networks.
+
+### Community Detection and Group Formation
+
+Unsupervised community detection is applied to extract groups of students directly from the network.
+Detected communities are then compared to known attributes using information-theoretic measures to understand which factors best explain group formation.
+Multiple community detection algorithms are tested and compared in terms of quality and computational cost.
+
+
+
+
+
+
